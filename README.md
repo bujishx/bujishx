@@ -4,11 +4,19 @@
 
 I build self-hosted apps for families and contribute fixes to open-source tools.
 
-## 往来有礼 · Gift Ledger
+## 往来有礼 · GiftLedger
 
 上次朋友结婚随了多少礼？过年收到的礼物，哪些还没回？我把这些问题做成了一本能放在家里 NAS 上的礼金账本。支持群晖 Container Manager 和 Ubuntu Docker Compose。
 
-[查看项目](https://github.com/bujishx/gift-ledger) · [下载发行版](https://github.com/bujishx/gift-ledger/releases/latest) · [English guide](https://github.com/bujishx/gift-ledger/blob/main/README.en.md)
+[查看项目](https://github.com/bujishx/gift-ledger) · [30 秒演示](https://github.com/bujishx/gift-ledger/blob/main/docs/preview/statistics-demo.gif) · [下载发行版](https://github.com/bujishx/gift-ledger/releases/latest) · [English guide](https://github.com/bujishx/gift-ledger/blob/main/README.en.md)
+
+## PR Footprints · GitHub 贡献足迹
+
+查一个 GitHub 用户名，看看哪些项目合并过你的代码、哪些贡献者名单已经更新。可以导出 PR 明细，或给自己的 README 做一张贡献卡片。
+
+[在线使用](https://bujishx.github.io/pr-footprints/) · [查看源码](https://github.com/bujishx/pr-footprints) · [Try it in English](https://bujishx.github.io/pr-footprints/?lang=en)
+
+<a href="https://bujishx.github.io/pr-footprints/"><img width="580" src="https://raw.githubusercontent.com/bujishx/pr-footprints/main/assets/sample.svg" alt="Dated snapshot of bujishx’s external pull requests and contributor listings"></a>
 
 ## 近期合并的贡献 · Selected fixes
 
