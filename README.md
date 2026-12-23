@@ -1,18 +1,18 @@
 ![dalezhang · bujishx · Self-hosted apps and developer tools](assets/ridge.svg)
 
-我做能部署在自己设备上的小工具，也参与开源软件的维护。最近在做家庭记账和开发者工具。
+我是 dalezhang，最近在做 GitHub 贡献追踪工具 PR Footprints，也维护能部署到家用 NAS 的礼金账本。
 
-I build self-hosted apps for families and contribute fixes to open-source tools.
+I build PR Footprints and a self-hosted gift ledger for families. I also contribute fixes to the tools I use.
 
 ## PR Footprints · GitHub 贡献足迹
 
-PR 合并了，项目的贡献者名单里能找到自己吗？点下面的卡片可以查我的合并记录和上榜项目。换成你的 GitHub 用户名，就能生成自己的卡片，也可以把项目清单导出为 CSV。
+**我的修复进了哪个版本？** 我提交的 [goofish-cli #93](https://github.com/fancyboi999/goofish-cli/pull/93) 修复了 Markdown 表格错位。用 [PR Footprints 查到 v0.12.6](https://bujishx.github.io/pr-footprints/?lang=zh&view=releases)，还能点开提交对比，核对版本标签里有没有这项修复。
 
-Click my weekly card to see the PRs behind the numbers. Enter your GitHub username to check your own contributor listings and make a card for your README.
+**Did your fix make it into a release?** [Follow two of my PRs from merge to release](https://bujishx.github.io/pr-footprints/?lang=en&view=releases). Enter your username to check tags, verify contributor listings and make a weekly profile card.
 
 <a href="https://bujishx.github.io/pr-footprints/?user=bujishx"><img width="640" src="./pr-footprints.svg" alt="bujishx’s merged pull requests and confirmed contributor listings"></a>
 
-[生成我的卡片](https://bujishx.github.io/pr-footprints/?lang=zh) · [Try it in English](https://bujishx.github.io/pr-footprints/?lang=en) · [项目源码](https://github.com/bujishx/pr-footprints) · [每周更新配置](.github/workflows/pr-footprints.yml)
+[查询我的贡献](https://bujishx.github.io/pr-footprints/?lang=zh) · [Try it in English](https://bujishx.github.io/pr-footprints/?lang=en) · [项目源码](https://github.com/bujishx/pr-footprints) · [每周更新配置](.github/workflows/pr-footprints.yml)
 
 ## 往来有礼 · GiftLedger
 
