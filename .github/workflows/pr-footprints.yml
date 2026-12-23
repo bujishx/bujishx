@@ -1,0 +1,16 @@
+name: Update PR Footprints
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 6 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: bujishx/pr-footprints@0f5e8380972d2eccd2073054626a9db2061e66a1
